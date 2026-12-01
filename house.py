@@ -593,7 +593,7 @@ while running:
 
     # ---------- TEKS JUDUL & INFORMASI ----------
     title = font_title.render(
-        f"4. Rumah 3D Minimalis | Mode (M): {current_mode} | Auto-Rotate (A): {'ON' if auto_rotate else 'OFF'}",
+        f"Rumah 3D Minimalis | Mode (M): {current_mode} | Auto-Rotate (A): {'ON' if auto_rotate else 'OFF'}",
         True,
         TEXT_DARK,
     )
