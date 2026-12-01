@@ -8,7 +8,7 @@ pygame.init()
 WIDTH = 960
 HEIGHT = 680
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("UTS_Grafkom Rumah 3D" )
+pygame.display.set_caption("Rumah 3D Minimalis")
 
 BG_COLOR = (234, 236, 240)
 TEXT_DARK = (32, 38, 48)
@@ -19,7 +19,7 @@ COLORS = {
     "base_top": np.array([134, 126, 122]),
     "base_side": np.array([112, 104, 100]),
     "tile_light": np.array([226, 224, 220]),
-    "tile_dark": np.array([91, 90, 91]),
+    "tile_dark": np.array([198, 196, 192]),
     "plinth": np.array([124, 116, 112]),
     "wall": np.array([246, 245, 242]),
     "roof": np.array([108, 116, 130]),
